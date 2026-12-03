@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Tanishq4258/LeetCode-Progress/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Tanishq4258/LeetCode-Progress/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/Tanishq4258/LeetCode-Progress/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/Tanishq4258/LeetCode-Progress/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Tanishq4258/LeetCode-Progress/tree/master/0053-maximum-subarray) |
 | [0079-word-search](https://github.com/Tanishq4258/LeetCode-Progress/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Tanishq4258/LeetCode-Progress/tree/master/0084-largest-rectangle-in-histogram) |
@@ -330,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Tanishq4258/LeetCode-Progress/tree/master/0037-sudoku-solver) |
+| [0051-n-queens](https://github.com/Tanishq4258/LeetCode-Progress/tree/master/0051-n-queens) |
 | [0079-word-search](https://github.com/Tanishq4258/LeetCode-Progress/tree/master/0079-word-search) |
 | [0494-target-sum](https://github.com/Tanishq4258/LeetCode-Progress/tree/master/0494-target-sum) |
 | [1079-letter-tile-possibilities](https://github.com/Tanishq4258/LeetCode-Progress/tree/master/1079-letter-tile-possibilities) |
@@ -341,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Tanishq4258/LeetCode-Progress/tree/master/0037-sudoku-solver) |
+| [0051-n-queens](https://github.com/Tanishq4258/LeetCode-Progress/tree/master/0051-n-queens) |
 ## Dancing Links
 |  |
 | ------- |
